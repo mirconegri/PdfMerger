@@ -1,9 +1,9 @@
-# File Merger (PDF Edition)
+# PdfMerger
 
 [![C++](https://img.shields.io/badge/Language-C%2B%2B17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-> 🌐 **<a href="https://pdfmerger.mirconegri.com" target="_blank">Visit the project website</a>**
+> **[Visit the project website](https://pdfmerger.mirconegri.com)**
 
 A command-line C++ tool that merges all PDF files in its working directory into a single output file, with interactive sort order (by name or modification date) and direction (ascending or descending), powered by Ghostscript.
 
@@ -52,13 +52,11 @@ No external C++ libraries are required beyond the standard library.
 ## Project Structure
 
 ```
-FileMerger/
+PdfMerger/
 ├── PdfMerger.cpp   # Main source — file discovery, sort, Ghostscript invocation
 ├── README.md
 └── LICENSE
 ```
-
-> The source file is named `PdfMerger.cpp`. Earlier versions of this README referenced a `FileMerger.cpp` build target that does not exist — the commands below reflect the actual filename.
 
 ## Getting Started
 
@@ -77,18 +75,18 @@ gswin64c --version    # Windows
 ### Installation
 
 ```bash
-git clone https://github.com/mirconegri/FileMerger.git
-cd FileMerger
+git clone https://github.com/mirconegri/PdfMerger.git
+cd PdfMerger
 ```
 
 Build:
 
 ```bash
 # Linux / macOS
-g++ -std=c++17 PdfMerger.cpp -o FileMerger
+g++ -std=c++17 PdfMerger.cpp -o PdfMerger
 
 # Windows (MinGW)
-g++ -std=c++17 PdfMerger.cpp -o FileMerger.exe
+g++ -std=c++17 PdfMerger.cpp -o PdfMerger.exe
 
 # Windows (MSVC)
 cl /std:c++17 PdfMerger.cpp
@@ -100,7 +98,7 @@ cl /std:c++17 PdfMerger.cpp
 2. Run:
 
 ```bash
-./FileMerger
+./PdfMerger
 ```
 
 3. Follow the interactive prompts:
@@ -128,21 +126,9 @@ No environment variables or configuration files are required. The only external 
 
 ## Contributing
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/your-feature`)
-3. Commit your changes with a clear message
-4. Open a Pull Request
+Contributions are welcome — particularly generic (non-PDF) file merge support, or a drag-and-drop GUI wrapper. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute, and open an [Issue](https://github.com/mirconegri/PdfMerger/issues) to discuss before implementing.
 
-Feature ideas welcome — particularly generic (non-PDF) file merge support, or a drag-and-drop GUI wrapper. Open an [Issue](https://github.com/mirconegri/FileMerger/issues) to discuss before implementing.
-
-### Author
-
-**Mirco Negri** — Computer Science @ UniTrento
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-00599C?style=for-the-badge&logo=globe&logoColor=white)](https://mirconegri.github.io/Portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mirconegri)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirco-negri-263810225)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mirconegri06@gmail.com)
+Maintained by **Mirco Negri** — Computer Science @ UniTrento.
 
 ## License
 
