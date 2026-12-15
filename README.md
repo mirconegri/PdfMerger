@@ -13,6 +13,7 @@ Built to solve a recurring personal pain point: merging scanned lecture notes an
 
 ## Table of Contents
 
+- [Preview](#preview)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
 - [Design Decisions](#design-decisions)
@@ -23,6 +24,13 @@ Built to solve a recurring personal pain point: merging scanned lecture notes an
 - [Contributing](#contributing)
 - [License](#license)
 
+## Preview
+
+| Terminal session | Merged output |
+|---|---|
+| ![PdfMerger terminal session](images/terminal.png) | ![Pages of the merged PDF](images/merged-pages.png) |
+
+Three one-page PDFs merged into a single three-page `merged_output.pdf`.
 ## Features
 
 - Automatically detects every `.pdf` file in the same directory as the executable
@@ -55,6 +63,7 @@ No external C++ libraries are required beyond the standard library.
 PdfMerger/
 ├── PdfMerger.cpp   # Main source — file discovery, sort, Ghostscript invocation
 ├── README.md
+├── images/          # README screenshots (terminal session, merged output)
 └── LICENSE
 ```
 
