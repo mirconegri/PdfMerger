@@ -1,5 +1,5 @@
 // PdfMerger.cpp
-// Merges all PDF files found in the same folder as the executable into one PDF.
+// Merges all PDF files found in the current working directory into one PDF.
 // The user is first asked how to sort the files (by name or by modification date),
 // then whether the order should be ascending or descending.
 //
