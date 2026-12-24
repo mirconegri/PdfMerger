@@ -5,6 +5,8 @@
 
 A command-line C++ tool that merges all PDF files in the current working directory into a single output file, with interactive sort order (by name or modification date) and direction (ascending or descending), powered by Ghostscript.
 
+Project page: [pdfmerger.mirconegri.com](https://pdfmerger.mirconegri.com)
+
 Built to solve a recurring personal pain point: merging scanned lecture notes and university handouts distributed as separate per-topic PDFs, while preserving correct PDF structure — not just concatenating raw bytes.
 
 ## Table of Contents
